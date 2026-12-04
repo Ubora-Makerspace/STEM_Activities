@@ -87,8 +87,8 @@ Kp decides how strongly the robot reacts. If Kp is too small, the robot is lazy 
 This is exactly what the first program in the screenshot does. It uses Kp only:
 
 ```
-left_power  = base_power - kp * deviation
-right_power = -1 * (base_power + kp * deviation)
+left_power  = base_power - correction
+right_power = -1 * (base_power + correction)
 ```
 
 The base power is the normal driving speed. The correction is taken from one wheel and added to the other, and that difference between the wheels is what steers the robot. The -1 on the right motor is just because the two motors face opposite directions, so one has to spin backwards for the robot to go forward. It has nothing to do with the control idea.

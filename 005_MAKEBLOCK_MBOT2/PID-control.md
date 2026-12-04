@@ -28,7 +28,7 @@ forever
     if pattern is 0001
         turn right a lot
 ```
-![line follower](./line-f.png)
+![line follower](.images/line-f.png)
 
 This work for slow speeds on a simple track.
 
@@ -177,6 +177,10 @@ forever
 
 Try changing kp to 0.1, then 0.8, then 3 and watch what happens. You should see it go lazy, then smooth, then wobbly.
 
+![line-follower with proportional gain correction](./images/pid.png)
+
+**The differential and integral correction require understanding the mathematics involved in the actual control so this is optional**
+
 ### Stage 2: add D
 
 Create two new variables, last_error and derivative. We keep the last error so we can compare it with the current one.
@@ -241,6 +245,7 @@ forever
 Keep ki small. Start at zero and only add some if the robot clearly sits to one side of the line.
 
 The button A stop script and the sensor-printing script from the screenshot stay exactly as they are. Keep the printing in its own script, away from the control loop, because slow print blocks inside the loop would change the timing.
+
 
 
 ## Tuning

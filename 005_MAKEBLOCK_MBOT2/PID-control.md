@@ -76,6 +76,7 @@ PID is the way of choosing the right correction. It looks at the error in three 
 The P term looks at the error right now. The correction is proportional to it, which just means that twice the error gives twice the correction.
 
 ```
+`Kp` is the constant of proportionality
 correction = Kp * error
 ```
 

@@ -28,7 +28,7 @@ forever
     if pattern is 0001
         turn right a lot
 ```
-![line follower](.images/line-f.png)
+![line follower](./images/line-f.png)
 
 This work for slow speeds on a simple track.
 
